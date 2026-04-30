@@ -1,0 +1,12 @@
+1.hi
+2.welcome 
+3.to 
+4.viven 
+5.embedded
+6.system 
+7.accademy
+8.thi
+9.is
+10.a
+11.linux
+12.programming
